@@ -1,0 +1,8 @@
+{
+  "name": "New Year Cutout Collage Maker",
+  "description": "Customize cutout characters, cut lines, scenes & print themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
